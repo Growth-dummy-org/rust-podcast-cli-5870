@@ -1,0 +1,6 @@
+[package]
+name = "rust-podcast-cli-5870"
+version = "0.1.4"
+edition = "2021"
+
+[dependencies]
